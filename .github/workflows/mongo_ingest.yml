@@ -31,4 +31,4 @@ jobs:
       - name: Insert 5 security log records
         env:
           MONGO_URI: ${{ secrets.MONGO_URI }}
-        run: python scripts/insert_5_logs.py
+        run: python ingest.py
